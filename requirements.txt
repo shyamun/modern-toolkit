@@ -1,0 +1,31 @@
+# Modern File Toolkit - dependencies
+# Install with: pip install -r requirements.txt
+
+customtkinter>=5.2.2
+Pillow>=10.0.0
+PyMuPDF>=1.24.0          # PDF <-> image rendering (fitz)
+pdfplumber>=0.11.0        # PDF table extraction
+reportlab>=4.0.0          # CSV/Excel -> PDF rendering, fallback docx/pptx/xlsx -> pdf
+openpyxl>=3.1.0           # Excel read/write
+python-docx>=1.1.0        # Word read/write
+python-pptx>=0.6.23       # PowerPoint read/write
+pytesseract>=0.3.10       # OCR for image -> Excel
+yt-dlp>=2025.1.1          # YouTube / Instagram downloader
+# NOTE: YouTube/Instagram change their site internals often, which breaks yt-dlp until it's
+# patched (usually within a day or two). If downloads suddenly start failing, first run:
+#     pip install -U yt-dlp
+# before assuming anything else is wrong.
+
+# --- System-level tools (NOT installed by pip, install separately) ---
+# LibreOffice (soffice)  -> best-fidelity docx/pptx/xlsx <-> pdf conversion
+#                           Windows/Mac: https://www.libreoffice.org/download
+#                           Linux: sudo apt install libreoffice
+# Tesseract OCR          -> required for Image -> Excel
+#                           Windows: https://github.com/UB-Mannheim/tesseract/wiki
+#                           Linux:   sudo apt install tesseract-ocr
+#                           Mac:     brew install tesseract
+# ffmpeg                 -> required for YouTube/Instagram audio extraction (mp3) and
+#                           merging separate video+audio streams at high quality
+#                           Windows: https://ffmpeg.org/download.html (add to PATH)
+#                           Linux:   sudo apt install ffmpeg
+#                           Mac:     brew install ffmpeg
